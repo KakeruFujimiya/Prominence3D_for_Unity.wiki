@@ -18,4 +18,24 @@ Unityで任意の場所に「Resources」というフォルダを作成し、書
 ## ②サンプルプログラムをダウンロード
 [https://github.com/KakeruFujimiya/Prominence3D_Runtime_Unity](https://github.com/KakeruFujimiya/Prominence3D_Runtime_Unity)へ行き、<br>
 必要なファイルをダウンロードします。<br>
-![ダウンロード](https://camo.githubusercontent.com/caf6442fe7b60d716cea4d4ab7976e130946e6cb/687474703a2f2f67616d652d68696b6964617368692e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031362f31322f73735f646f776e6c6f61642d312e706e67)
+![ダウンロード](http://game-hikidashi.com/wp-content/uploads/2016/12/ss_download-1.png)<br><br>
+
+## ③必要なファイルを取り込む
+ダウンロードしたZipファイルを解凍し、その中のAssetsフォルダ内にある<br>
+「Prominence3D」フォルダを、自作ゲームのAssetsフォルダにコピーする。<br>
+![Prominence3Dフォルダ](http://game-hikidashi.com/wp-content/uploads/2017/01/unity01.png)<br><br>
+
+## ④エンジンの準備
+Prominence3Dフォルダの中に「P3DEngine」というプレハブがあるので、それをシーンに配置する。<br>
+配置したP3DEngineを選択して、インスペクターで次のように設定する。<br>
+* File Directory　⇒　エフェクトファイルを保存した場所<br>
+* Effect File　⇒　Sizeに使いたいエフェクトの数、Element0～にエフェクトのファイル名<br><br>
+![P3DEngineの設定](http://game-hikidashi.com/wp-content/uploads/2017/01/unity02.png)<br>
+それ以外の項目は、基本的にそのままでＯＫです。<br><br>
+
+## ⑤エフェクトの再生
+エフェクトを再生したいタイミングで、次のスクリプトを記述します。<br>
+`GameObject.Find("P3DEngine").GetComponent<P3DEngine>().Play(0, new Vector3(0, 0, 0), false);`<br>
+第１引数は再生したいエフェクトの番号。（④でファイル名を指定したElementの番号）<br>
+第２引数はエフェクトを出したい場所。<br>
+第３引数はループ再生させるかどうか。<br>
