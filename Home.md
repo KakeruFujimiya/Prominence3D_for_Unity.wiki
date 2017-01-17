@@ -27,7 +27,7 @@ Unityで任意の場所に「Resources」というフォルダを作成し、書
 ※「*.p3b」ファイルと使用している素材ファイルは、同じ場所に置いてください。<br><br>
 
 ### ②サンプルプログラムをダウンロード
-[https://github.com/KakeruFujimiya/Prominence3D_Runtime_Unity](https://github.com/KakeruFujimiya/Prominence3D_Runtime_Unity)へ行き、<br>
+[https://github.com/KakeruFujimiya/Prominence3D_for_Unity](https://github.com/KakeruFujimiya/Prominence3D_for_Unity)へ行き、<br>
 必要なファイルをダウンロードします。<br>
 ![ダウンロード](http://game-hikidashi.com/wp-content/uploads/2016/12/ss_download-1.png)<br><br>
 
