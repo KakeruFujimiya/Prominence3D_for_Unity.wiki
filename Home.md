@@ -24,14 +24,15 @@ Unityで任意の場所に「Resources」というフォルダを作成し、書
 ※バイナリ書き出しを行うには行うには、Prominence3Dのバージョンが1.7.3以上で、<br>
 　シリアルナンバーを購入してアクティベートしてある必要があります。<br>
 　　<br>
-※「*.p3b」ファイルと使用している素材ファイルは、同じ場所に置いてください。<br><br>
+※「*.p3b」ファイルと使用している素材ファイルは、同じ場所に置いてください。<br>
+※②でダウンロードするデータの中にサンプルがあるので、テスト用にお使いください。<br><br>
 
 ### ②サンプルプログラムをダウンロード
 [https://github.com/KakeruFujimiya/Prominence3D_for_Unity](https://github.com/KakeruFujimiya/Prominence3D_for_Unity)へ行き、<br>
 必要なファイルをダウンロードします。<br>
 ![ダウンロード](http://game-hikidashi.com/wp-content/uploads/2016/12/ss_download-1.png)<br><br>
 
-### ③必要なファイルを取り込む
+### ③ダウンロードしたファイルを取り込む
 ダウンロードしたZipファイルを解凍し、その中のAssetsフォルダ内にある<br>
 「Prominence3D」フォルダを、自作ゲームのAssetsフォルダにコピーする。<br>
 ![Prominence3Dフォルダ](http://game-hikidashi.com/wp-content/uploads/2017/01/unity01.png)<br><br>
